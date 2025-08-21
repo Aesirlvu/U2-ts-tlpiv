@@ -2,11 +2,11 @@ interface Shape {
   area: () => number;
 }
 class Circle implements Shape {
-  constructor(private width: number, private height: number) {}
+  constructor(private radius: number) {}
 
   area(): number {
-    return this.width * this.height;
+    return Math.PI * this.radius * this.radius;
   }
 }
-const circle = new Circle(10, 20);
+const circle = new Circle(10);
 console.log(`Area del circulo: ${circle.area()}`);
